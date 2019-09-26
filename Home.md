@@ -11,7 +11,7 @@ There is a lot of functionality that we will implement.  One objective is allowi
 
 ## Use Case
 ![Use Case Diagram](https://github.com/Mozdzem1/CollabProjTeam4/blob/master/Use%20Case.png)
-Represented in the diagram above is what the Volunteer, Admin and Event Coordinator can do.
+Represented in the diagram above is what the Volunteer, Admin and Event Organizer can do.
 
 ## Prototype Chart
 ![Prototype Chart Diagram](https://github.com/Mozdzem1/CollabProjTeam4/blob/master/Prototype%20Chart.png)
