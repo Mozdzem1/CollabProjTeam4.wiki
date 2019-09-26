@@ -1,4 +1,4 @@
-Welcome to the CollabProjTeam4 wiki!
+# Welcome to the CollabProjTeam4 wiki!
 
 ## Proposed Project Name
 SERVD 2.0
