@@ -1,7 +1,7 @@
 # Welcome to the CollabProjTeam4 wiki!
 
 ## Proposed Project Name
-SERVD 2.0
+Re-SERVD
 
 ## Problem To Be Solved
 We want to make SERVD a functional website where students can sign up for events that organizations will post there. Currently, volunteers can only view events and not RSVP or bookmark them. Also, students cannot make volunteer accounts; only organizations can make accounts that can post events. Another issue is that organizations cannot post waivers for volunteers to fill out for an event, and there needs to be a way for student volunteers to electronically send a waiver back to an organization before they participate in an event. 
