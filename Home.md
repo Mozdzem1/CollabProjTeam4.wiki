@@ -1,4 +1,4 @@
-# Welcome to the CollabProjTeam4 wiki!
+# Welcome to the Re-SERVD Volunteer Features Wiki!
 
 ## Proposed Project Name
 Re-SERVD
