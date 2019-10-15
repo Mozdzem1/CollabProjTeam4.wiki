@@ -1,0 +1,1 @@
+We will create a recovery database of the volunteers’ profiles, which will include their emails, list of past events, favorited events, and favorited organizations. 
