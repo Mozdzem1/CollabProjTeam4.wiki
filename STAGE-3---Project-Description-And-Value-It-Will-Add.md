@@ -1,0 +1,1 @@
+Our commitments to SERVD will add functions that will enable volunteers to sign up for events, favorite organizations and events, listing events that the student has been involved with, and get email notifications for events. The value that these features will add is to make SERVD usable by the campus community and integrated into the TCNJ network of student applications. 
