@@ -23,12 +23,12 @@ In order for the SERVD system to provide value it will need to overcome economic
 SERVD will need to be easy to access and user friendly so that students will want to volunteer for events due to ease of signing up. We also need to make sure that only students can sign up for these events so that unwanted people do not show up to any of the organizations’ events. 
 
 ## Stakeholders’ Feedback
-*Do a head count for the amount of students signed up for an event
-*Provide information on what events students have signed up, and provide information as to what events students are interested in
-*Keep student-profiles private
-*Do not include phone number as an attribute of student profiles
-*Generate a list for each event viewable by the organizations only, containing information about who has signed up for their event, and what their respective email is.
-*Provide information about volunteers skill sets 
+* Do a head count for the amount of students signed up for an event
+* Provide information on what events students have signed up, and provide information as to what events students are interested in
+* Keep student-profiles private
+* Do not include phone number as an attribute of student profiles
+* Generate a list for each event viewable by the organizations only, containing information about who has signed up for their event, and what their respective email is.
+* Provide information about volunteers skill sets 
 
 ## Legal Issues
 One legal issue we will have is to make sure that Re-SERVD is ADA compliant. This will address the Americans with Disabilities Act. This means that we have to make sure the website is able to be used by people with disabilities and to make sure that people with disabilities are not excluded from participating in any of the events offered on Re-SERVD. We can get more information about this from the Office of Disability Support Services at TCNJ.
@@ -39,15 +39,31 @@ One legal issue we will have is to make sure that Re-SERVD is ADA compliant. Thi
 Represented in the diagram above is what the Volunteer can do inside the system.
 ## Use Case Descriptions
 ### Volunteer View Profile
-Actor: User
-Precondition: User is logged in
-Trigger: The user wants to view their profile
-Normal Scenario: 
-1.User clicks on My Profile Button
-2.Their profile page is loaded
-Exceptions: None
-Priority: Medium
-Open Issues: None
+* Actor: User
+* Precondition: User is logged in
+* Trigger: The user wants to view their profile
+* Normal Scenario: 
+  1. User clicks on My Profile Button
+  2. Their profile page is loaded
+* Exceptions: None
+* Priority: Medium
+* Open Issues: None
+### Volunteer Edit Profile
+* Actor: User
+* Precondition: User is logged in
+* Trigger: The user wants to edit their profile
+* Normal Scenario: 
+  1. User clicks on My Profile Button
+  2. Their profile page is loaded
+  3. User clicks on Edit Profile Button
+  4. User edits profile information
+  5. User clicks Save Button
+  6. Their newly changed profile page is loaded
+* Exceptions:
+  * The information entered is invalid: Changes are not saved and user is still in edit mode. The information that was invalid is highlighted and a message is displayed as to why it is invalid
+* Priority: Medium
+* Open Issues:
+  * What constitutes invalid information?
 
 
 ## Prototype Chart
