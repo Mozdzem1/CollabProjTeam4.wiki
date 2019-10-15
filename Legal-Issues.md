@@ -1,0 +1,1 @@
+One legal issue we will have is to make sure that Re-SERVD is ADA compliant. This will address the Americans with Disabilities Act. This means that we have to make sure the website is able to be used by people with disabilities and to make sure that people with disabilities are not excluded from participating in any of the events offered on Re-SERVD. 
