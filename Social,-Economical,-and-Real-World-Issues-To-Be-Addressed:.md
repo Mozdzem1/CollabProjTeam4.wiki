@@ -1,0 +1,11 @@
+#Social
+
+In order for the SERVD system to provide value it will need to build organization awareness, generate committed volunteers, and transform volunteers into repeat volunteers. SERVD will build organization awareness by providing a platform in which an organization can provide details about itself as well as details and requirements about its events. SERVD makes no attempt to transform one-time volunteers into repeating volunteers. We will tackle this issue by beginning to implement a notification system that could be capable of informing volunteers of events that they have previously signed up for needing volunteers again. We will begin to implement this notification system by tackling the issue of non-comitale volunteers. These are volunteers who expressed interest in an event but do not show up either due to lack of diligence or forgetfulness. The notification system will email these students reminding them of the event and the organization's need for help.
+
+#Economical
+
+In order for the SERVD system to provide value it will need to overcome economic hurdles such as a lack of funding for system maintenance and cost of transportation to an event. We are handling the issue of cost of maintaining the system in two parts. First, we are thoroughly documenting our work so that the time invested in maintenance is lessened. Second, we are developing the system iteratively so that each iteration is a functioning product, allowing it to be developed further when support becomes available or used as is. The second major economic issue we identified was volunteers will need to know what sort of transportation is required to get to the event. We are providing an attribute on the students profile to indicate what sort of transportation they are comfortable with walking, car, bus. Collecting this information would allow the system to be further developed in the future allowing volunteers to filter results based on their preferences. 
+	
+#Real-World
+
+SERVD will need to be easy to access and user friendly so that students will want to volunteer for events due to ease of signing up. We also need to make sure that only students can sign up for these events so that unwanted people do not show up to any of the organizations’ events. 
