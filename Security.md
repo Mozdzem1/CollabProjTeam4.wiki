@@ -1,0 +1,1 @@
+Students will not be able to view each others’ profiles. We are making the assumption that for volunteers, the TCNJ sign-in service will be used, making SERVD only accessible on the volunteers side to TCNJ students, with only valid TCNJ emails being used to log into the system.  User can set their profile to private if they don’t want organizations to be able to view them.
