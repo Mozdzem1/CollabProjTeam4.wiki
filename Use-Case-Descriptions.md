@@ -1,4 +1,4 @@
-**Volunteer View Profile**
+# **Volunteer View Profile**
 Actor: User
 Precondition: User is logged in
 Trigger: The user wants to view their profile
@@ -9,7 +9,7 @@ Exceptions: None
 Priority: Medium
 Open Issues: None
 
-**Volunteer Edit Profile**
+# **Volunteer Edit Profile**
 Actor: User
 Precondition: User is logged in
 Trigger: The user wants to edit their profile
@@ -26,7 +26,7 @@ Priority: Medium
 Open Issues:
 * What constitutes invalid information?
 
-**View Event**
+# **View Event**
 Actor: User
 Precondition: User is logged in
 Trigger: The user wants to view an event
@@ -37,7 +37,7 @@ Exceptions: None
 Priority: High
 Open Issues: None
 
-**Sign Up for Event**
+# **Sign Up for Event**
 Actor: User
 Precondition: User is logged in
 Trigger: The user wants to sign up for an event
@@ -55,7 +55,7 @@ Priority: High
 Open Issues:
 * Where is the page that displays pending events (Profile or seperate)
 
-**Favorite Event**
+# **Favorite Event**
 Actor: User
 Precondition: User is logged in
 Trigger: The user wants to favorite an event
@@ -70,7 +70,7 @@ Priority: Low
 Open Issues:
 * What symbol should be used (Star, heart, other)
 
-**Favorite Organization**
+# **Favorite Organization**
 Actor: User
 Precondition: User is logged in
 Trigger: The user wants to favorite an organization and be notified when they post events
