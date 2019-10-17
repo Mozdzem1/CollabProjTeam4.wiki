@@ -1,4 +1,3 @@
-# Welcome to the Re-SERVD Volunteer Features Wiki!
 
 ## Proposed Project Name
 Re-SERVD
