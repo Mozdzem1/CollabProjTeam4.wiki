@@ -22,6 +22,6 @@
 
 ![](https://raw.githubusercontent.com/Mozdzem1/CollabProjTeam4/master/SERVD%20Volunteer%20SSDs%20(4).png)
 
-#User Views Favorite Events List
+# User Views Favorite Events List
 
 ![](https://raw.githubusercontent.com/Mozdzem1/CollabProjTeam4/master/SERVD%20Volunteer%20SSDs%20(5).png)
